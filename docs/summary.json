@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11 16:56 UTC",
+  "generated_at": "2026-12-12 15:55 UTC",
   "total": 10,
   "ok": 10,
   "errors": 0,
   "top_discount": {
-    "ticker": "00991A.TW",
-    "pd": -9.25
+    "ticker": "00910.TW",
+    "pd": -2.6
   },
   "top_premium": {
-    "ticker": "00885.TW",
-    "pd": -1.56
+    "ticker": "0056.TW",
+    "pd": 0.47
   },
   "top_vol": {
     "ticker": "0050.TW",
-    "vol_ratio": 3.14
+    "vol_ratio": 3.16
   }
 }
