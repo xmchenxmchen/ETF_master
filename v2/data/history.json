@@ -1,6 +1,15 @@
 {
     "0050.TW": [
         {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 87.05,
+            "pd_rate": 1.1621150493898895,
+            "vol_ratio": 1.0507594424140303,
+            "yield": 1.8380241240666284,
+            "div_amount": null
+        },
+        {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
             "price": 86.15,
@@ -170,15 +179,6 @@
             "vol_ratio": 1.4832218508508836,
             "yield": 1.7718715393134001,
             "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 95.7,
-            "pd_rate": 10.546378653113099,
-            "vol_ratio": 0.1691795478626027,
-            "yield": 1.671891327063741,
-            "div_amount": null
         }
     ],
     "VOO": [
@@ -224,6 +224,15 @@
         }
     ],
     "0056.TW": [
+        {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 44.52,
+            "pd_rate": -0.6028131279303327,
+            "vol_ratio": 1.5103840282942849,
+            "yield": 11.087151841868822,
+            "div_amount": null
+        },
         {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
@@ -394,15 +403,6 @@
             "vol_ratio": 1.7640946193311573,
             "yield": 10.810337275514675,
             "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 49.94,
-            "pd_rate": 10.953121528549211,
-            "vol_ratio": 0.9192523391829719,
-            "yield": 9.883860632759312,
-            "div_amount": null
         }
     ],
     "009816.TW": [
@@ -568,6 +568,15 @@
         }
     ],
     "00991A.TW": [
+        {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 11.2,
+            "pd_rate": 0.08936550491510087,
+            "vol_ratio": 1.064671501812337,
+            "yield": 0.0,
+            "div_amount": null
+        },
         {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
@@ -738,18 +747,18 @@
             "vol_ratio": 2.752826715170232,
             "yield": 0.0,
             "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 12.36,
-            "pd_rate": 11.351351351351349,
-            "vol_ratio": 8.960874240391485,
-            "yield": 0.0,
-            "div_amount": null
         }
     ],
     "00878.TW": [
+        {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 27.47,
+            "pd_rate": 0.32870708546384175,
+            "vol_ratio": 1.092290469508082,
+            "yield": 0.0,
+            "div_amount": null
+        },
         {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
@@ -920,18 +929,18 @@
             "vol_ratio": 0.9402124541419554,
             "yield": 0.0,
             "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 30.81,
-            "pd_rate": 10.193133047210292,
-            "vol_ratio": 0.9101383411509698,
-            "yield": 0.0,
-            "div_amount": null
         }
     ],
     "009805.TW": [
+        {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 13.52,
+            "pd_rate": -0.44182621502209496,
+            "vol_ratio": 0.5485450154263187,
+            "yield": 0.0,
+            "div_amount": null
+        },
         {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
@@ -1102,18 +1111,18 @@
             "vol_ratio": 1.60863105910013,
             "yield": 0.0,
             "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 13.98,
-            "pd_rate": 5.350414468726457,
-            "vol_ratio": 1.3090944521650232,
-            "yield": 0.0,
-            "div_amount": null
         }
     ],
     "00885.TW": [
+        {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 17.2,
+            "pd_rate": 0.6436512580456374,
+            "vol_ratio": 0.454877296614681,
+            "yield": 0.0,
+            "div_amount": null
+        },
         {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
@@ -1284,18 +1293,18 @@
             "vol_ratio": 1.5813328735556254,
             "yield": 0.0,
             "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 17.67,
-            "pd_rate": -0.2821670428893745,
-            "vol_ratio": 0.626992078773421,
-            "yield": 0.0,
-            "div_amount": null
         }
     ],
     "00910.TW": [
+        {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 48.9,
+            "pd_rate": -0.7308160779537138,
+            "vol_ratio": 0.5472845258741942,
+            "yield": 0.0,
+            "div_amount": null
+        },
         {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
@@ -1466,18 +1475,18 @@
             "vol_ratio": 1.0251761202676795,
             "yield": 0.0,
             "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 45.67,
-            "pd_rate": 5.424746075715608,
-            "vol_ratio": 1.2167625699325173,
-            "yield": 0.0,
-            "div_amount": null
         }
     ],
     "00929.TW": [
+        {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 22.1,
+            "pd_rate": -0.045228403437349664,
+            "vol_ratio": 1.2133192617612913,
+            "yield": 0.0,
+            "div_amount": null
+        },
         {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
@@ -1648,18 +1657,18 @@
             "vol_ratio": 0.8449721457649386,
             "yield": 0.0,
             "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 23.8,
-            "pd_rate": 10.083256244218315,
-            "vol_ratio": 1.5872296330265554,
-            "yield": 0.0,
-            "div_amount": null
         }
     ],
     "00934.TW": [
+        {
+            "timestamp": "2026-12-14 16:07",
+            "type": "pd",
+            "price": 24.87,
+            "pd_rate": 0.24183796856107326,
+            "vol_ratio": 1.0837355433119351,
+            "yield": 0.0,
+            "div_amount": null
+        },
         {
             "timestamp": "2026-12-13 14:50",
             "type": "pd",
@@ -1828,15 +1837,6 @@
             "price": 24.65,
             "pd_rate": -5.046224961479207,
             "vol_ratio": 1.296764274300487,
-            "yield": 0.0,
-            "div_amount": null
-        },
-        {
-            "timestamp": "2026-11-24 11:26",
-            "type": "pd",
-            "price": 26.01,
-            "pd_rate": 7.213520197856553,
-            "vol_ratio": 1.3585525337576085,
             "yield": 0.0,
             "div_amount": null
         }
